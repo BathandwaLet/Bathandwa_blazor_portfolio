@@ -1,0 +1,36 @@
+<div class="cert-tile" @onclick="Toggle">
+    <div class="cert-header">
+        <img src="@Image" alt="@Title" />
+        <div class="cert-meta">
+            <h3>@Title</h3>
+            <p>@Subtitle</p>
+            <span class="toggle">
+                @(IsOpen ? "▲ Hide certificates" : "▼ View certificates")
+            </span>
+        </div>
+    </div>
+
+    @if (IsOpen)
+    {
+        <div class="cert-body" @onclick:stopPropagation>
+            <p class="cert-description">@Description</p>
+
+            <div class="cert-grid">
+                @ChildContent
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public string Subtitle { get; set; } = "";
+    [Parameter] public string Description { get; set; } = "";
+    [Parameter] public string Image { get; set; } = "";
+
+    [Parameter] public RenderFragment? ChildContent { get; set; }
+
+    private bool IsOpen;
+
+    void Toggle() => IsOpen = !IsOpen;
+}

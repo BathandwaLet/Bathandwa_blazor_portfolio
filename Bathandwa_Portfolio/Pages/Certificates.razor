@@ -1,34 +1,64 @@
 @page "/certificates"
-<h2 xmlns="http://www.w3.org/1999/html">Certificates</h2>
+<h2>Certificates</h2>
 
-<h4>AI Skills Hub</h4>
-<p>
-    <strong>June 2025</strong> <br />
-    Completed a comprehensive AI Fundamentals certification program through a partnership between Microsoft and 
-    Durban University of Technology (DUT)  <br/>
-    Courses included:
-    <li>AI Fundamentals:
-        <a href="certificates/AI_Skills_Hub/AI%20Fundamentals.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-    <li>Generative AI:
-        <a href="certificates/AI_Skills_Hub/Generative%20AI.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-    <li>Search Technology:
-        <a href="certificates/AI_Skills_Hub/Search%20Technology.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-    <li>Responsible AI:
-        <a href="certificates/AI_Skills_Hub/Responsible%20AI.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-    <li>Microsoft Copilot:
-        <a href="certificates/AI_Skills_Hub/Microsoft%20Copilot.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-    <li>AI & Accessibility:
-        <a href="certificates/AI_Skills_Hub/AI%20and%20Accessibility.pdf" target="_blank">
-            View Certificate (PDF)
-        </a> </li>
-</p>
+<div class="certificate-program">
+    <div class="program-header" @onclick="Toggle">
+        <img src="Images/AI_Skills_Hub_Images/AI_Skills_Hub.png" class="program-logo" />
+
+        <div class="program-info">
+            <h3>DUT × Microsoft — AI Skills Hub</h3>
+            <p>
+                A structured AI learning track completed alongside my ICT studies,
+                covering AI Fundamentals, Responsible AI, AI and Accessibility, Generative Ai, Microsoft Copilot,
+                Search Technology.
+            </p>
+            <span class="program-meta">6 certificates • Click to expand</span>
+        </div>
+    </div>
+
+    @if (expanded)
+    {
+        <div class="certificate-grid">
+
+            <a href="certificates/AI_Skills_Hub/AI%20Fundamentals.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/AI_Fundamentals.png" />
+                <span>AI Fundamentals</span>
+            </a>
+
+            <a href="certificates/AI_Skills_Hub/Generative%20AI.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/GenerativeAI.png" />
+                <span>Generative AI</span>
+            </a>
+
+            <a href="certificates/AI_Skills_Hub/Search%20Technology.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/Search_Technology.png" />
+                <span>Search Technology</span>
+            </a>
+
+            <a href="certificates/AI_Skills_Hub/Responsible%20AI.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/Responsible_AI.png" />
+                <span>Responsible AI</span>
+            </a>
+
+            <a href="certificates/AI_Skills_Hub/Microsoft%20Copilot.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/Microsoft_Copilot.png" />
+                <span>Microsoft Copilot</span>
+            </a>
+
+            <a href="certificates/AI_Skills_Hub/AI%20and%20Accessibility.pdf" target="_blank" class="cert-tile">
+                <img src="Images/AI_Skills_Hub_Images/AI_and_Accessibility.png" />
+                <span>AI and Accessibility</span>
+            </a>
+
+        </div>
+    }
+</div>
+
+@code {
+    private bool expanded = false;
+
+    void Toggle()
+    {
+        expanded = !expanded;
+    } 
+}

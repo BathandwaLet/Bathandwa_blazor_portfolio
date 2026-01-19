@@ -106,3 +106,146 @@ html, body {
 .skill-inline:hover img {
     opacity: 1;
 }
+
+/* CERTIFICATE TILE */
+.cert-tile {
+    border: 1px solid #1f2937;
+    border-radius: 14px;
+    padding: 1.25rem;
+    background: #020617;
+    cursor: pointer;
+    transition: border 0.2s ease, transform 0.2s ease;
+}
+
+.cert-tile:hover {
+    border-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+.cert-header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.cert-header img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.cert-meta h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    color: #e5e7eb;
+}
+
+.cert-meta p {
+    margin: 0.25rem 0;
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.toggle {
+    font-size: 0.75rem;
+    color: #38bdf8;
+}
+
+.program-logo {
+    width: 400px;          /* controls size */
+    height: auto;
+    flex-shrink: 0;       /* prevents squishing */
+    opacity: 0.95;
+}
+
+/* EXPANDED BODY */
+.cert-body {
+    margin-top: 1rem;
+    border-top: 1px solid #1f2937;
+    padding-top: 1rem;
+}
+
+.cert-description {
+    font-size: 0.85rem;
+    color: #d1d5db;
+    margin-bottom: 1rem;
+}
+
+/* CERT GRID */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+}
+
+.cert-grid img {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #1f2937;
+    transition: transform 0.2s ease;
+}
+
+.cert-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* PDF CERTIFICATE CARDS */
+.pdf-card {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 0.9rem;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    background: #020617;
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: border 0.2s ease, transform 0.2s ease;
+}
+
+.pdf-card img {
+    width: 22px;
+    height: 22px;
+}
+
+.pdf-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-2px);
+}
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1.25rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.cert-tile {
+    background: #020617;
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 0.75rem;
+    text-decoration: none;
+    color: #e5e7eb;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.cert-tile:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+}
+
+.cert-tile img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+}
+
+.cert-tile span {
+    font-size: 0.85rem;
+    text-align: center;
+    display: block;
+    color: #9ca3af;
+}

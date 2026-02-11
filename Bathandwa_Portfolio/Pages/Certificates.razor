@@ -4,21 +4,22 @@
     <h2>Certificates</h2>
 
     <div class="certificate-program">
-        <div class="program-header" @onclick="Toggle">
+        <div class="program-header" @onclick="aiToggle">
             <img src="Images/AI_Skills_Hub_Images/AI_Skills_Hub.png" class="program-logo" />
 
             <div class="program-info">
                 <h3>DUT × Microsoft — AI Skills Hub</h3>
+                <p class="program-date">June 2025</p>
                 <p>
                     A structured AI learning track completed alongside my ICT studies,
-                    covering AI Fundamentals, Responsible AI, AI and Accessibility, Generative Ai, Microsoft Copilot,
+                    covering AI Fundamentals, Responsible AI, AI and Accessibility, Generative AI, Microsoft Copilot,
                     Search Technology.
                 </p>
                 <span class="program-meta">6 certificates • Click to expand</span>
             </div>
         </div>
 
-        @if (expanded)
+        @if (aiExpanded)
         {
             <div class="certificate-grid">
 
@@ -57,21 +58,29 @@
     </div>
     
     <div class = "certificate-program">
-        <div class="program-header" @onclick="Toggle">
-            <img src="" class = "program-logo">
+        <div class="program-header" @onclick="fccToggle">
+            <img src="Images/FreeCodeCamp/FreeCodeCamp_logo.png" class = "program-logo">
             <div class="program-info">
                 <h3>FreeCodeCamp x Microsoft - Foundational C# with Microsoft</h3>
+                <p class="program-date">February 2026</p>
                 <p>
-                    A learning path that teaches the fundamentals of C# programming done via the microsoft learn site
-                    with a final exam on free code camp. This covered (list everything covered)  
+                    A learning path that taught me the fundamentals of C# programming and the .NET console development.
+                    Includes some guided projects to enforce the theory. The key concepts included writing and running C# console applications,
+                    using variables, datatypes, logic, loops, methods, exception handling and debugging.
+                    It was completed via the Microsoft Learn site.
                 </p>
+                
+                <a href="https://www.freecodecamp.org/certification/fcc-f012aaa4-2833-4d46-9bd7-d654ade3a5e8/foundational-c-sharp-with-microsoft" target="_blank">
+                    <span>To verify this certificate click here</span>
+                </a>
+                
                 <span class="program-meta">1 certificate • Click to expand</span>
             </div>
 
         </div>
     </div>
     
-    @if (expanded)
+    @if (fccExpanded)
     {
         <div class = "certificate-grid">
             <a href="certificates/FreeCodeCamp/FreeCodeCampxMicrosoft/FoundationalCsharp.pdf" target="_blank" class="cert-tile">
@@ -86,10 +95,17 @@
 
 
 @code {
-    private bool expanded = false;
+    private bool aiExpanded = false;
+    private bool fccExpanded = false;
 
-    void Toggle()
+    void aiToggle()
     {
-        expanded = !expanded;
-    } 
+        aiExpanded = !aiExpanded;
+    }
+    
+    void fccToggle()
+    {
+        fccExpanded = !fccExpanded;
+    }
+
 }

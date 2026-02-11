@@ -1,5 +1,11 @@
 @page "/projects/risk-n-reward"
 
+@inject NavigationManager Nav
+
+<button class="back-btn" @onclick="GoBack">
+    ← Back to Projects
+</button>
+
 <section class="project-page">
 
     <header class="project-hero">
@@ -115,3 +121,10 @@
     </article>
 
 </section>
+
+@code {
+    void GoBack()
+    {
+        Nav.NavigateTo("/projects");
+    }
+}

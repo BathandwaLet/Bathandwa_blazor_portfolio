@@ -1,0 +1,14 @@
+@page "/projects/portfolio-website"
+
+@inject NavigationManager Nav
+
+<button class="back-btn" @onclick="GoBack">
+    ← Back to Projects
+</button>
+
+@code {
+    void GoBack()
+    {
+        Nav.NavigateTo("/projects");
+    }
+}

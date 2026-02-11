@@ -1,58 +1,89 @@
 @page "/certificates"
-<h2>Certificates</h2>
 
-<div class="certificate-program">
-    <div class="program-header" @onclick="Toggle">
-        <img src="Images/AI_Skills_Hub_Images/AI_Skills_Hub.png" class="program-logo" />
+<div class="page-container">
+    <h2>Certificates</h2>
 
-        <div class="program-info">
-            <h3>DUT × Microsoft — AI Skills Hub</h3>
-            <p>
-                A structured AI learning track completed alongside my ICT studies,
-                covering AI Fundamentals, Responsible AI, AI and Accessibility, Generative Ai, Microsoft Copilot,
-                Search Technology.
-            </p>
-            <span class="program-meta">6 certificates • Click to expand</span>
+    <div class="certificate-program">
+        <div class="program-header" @onclick="Toggle">
+            <img src="Images/AI_Skills_Hub_Images/AI_Skills_Hub.png" class="program-logo" />
+
+            <div class="program-info">
+                <h3>DUT × Microsoft — AI Skills Hub</h3>
+                <p>
+                    A structured AI learning track completed alongside my ICT studies,
+                    covering AI Fundamentals, Responsible AI, AI and Accessibility, Generative Ai, Microsoft Copilot,
+                    Search Technology.
+                </p>
+                <span class="program-meta">6 certificates • Click to expand</span>
+            </div>
+        </div>
+
+        @if (expanded)
+        {
+            <div class="certificate-grid">
+
+                <a href="certificates/AI_Skills_Hub/AI%20Fundamentals.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/AI_Fundamentals.png" />
+                    <span>AI Fundamentals</span>
+                </a>
+
+                <a href="certificates/AI_Skills_Hub/Generative%20AI.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/GenerativeAI.png" />
+                    <span>Generative AI</span>
+                </a>
+
+                <a href="certificates/AI_Skills_Hub/Search%20Technology.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/Search_Technology.png" />
+                    <span>Search Technology</span>
+                </a>
+
+                <a href="certificates/AI_Skills_Hub/Responsible%20AI.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/Responsible_AI.png" />
+                    <span>Responsible AI</span>
+                </a>
+
+                <a href="certificates/AI_Skills_Hub/Microsoft%20Copilot.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/Microsoft_Copilot.png" />
+                    <span>Microsoft Copilot</span>
+                </a>
+
+                <a href="certificates/AI_Skills_Hub/AI%20and%20Accessibility.pdf" target="_blank" class="cert-tile">
+                    <img src="Images/AI_Skills_Hub_Images/AI_and_Accessibility.png" />
+                    <span>AI and Accessibility</span>
+                </a>
+
+            </div>
+        }
+    </div>
+    
+    <div class = "certificate-program">
+        <div class="program-header" @onclick="Toggle">
+            <img src="" class = "program-logo">
+            <div class="program-info">
+                <h3>FreeCodeCamp x Microsoft - Foundational C# with Microsoft</h3>
+                <p>
+                    A learning path that teaches the fundamentals of C# programming done via the microsoft learn site
+                    with a final exam on free code camp. This covered (list everything covered)  
+                </p>
+                <span class="program-meta">1 certificate • Click to expand</span>
+            </div>
+
         </div>
     </div>
-
+    
     @if (expanded)
     {
-        <div class="certificate-grid">
-
-            <a href="certificates/AI_Skills_Hub/AI%20Fundamentals.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/AI_Fundamentals.png" />
-                <span>AI Fundamentals</span>
+        <div class = "certificate-grid">
+            <a href="certificates/FreeCodeCamp/FreeCodeCampxMicrosoft/FoundationalCsharp.pdf" target="_blank" class="cert-tile">
+                <img src = "Images/FreeCodeCamp/FoundationalCsharp/FoundationalCsharp.png" />
+                <span>Foundational C# with Microsoft</span>
             </a>
-
-            <a href="certificates/AI_Skills_Hub/Generative%20AI.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/GenerativeAI.png" />
-                <span>Generative AI</span>
-            </a>
-
-            <a href="certificates/AI_Skills_Hub/Search%20Technology.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/Search_Technology.png" />
-                <span>Search Technology</span>
-            </a>
-
-            <a href="certificates/AI_Skills_Hub/Responsible%20AI.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/Responsible_AI.png" />
-                <span>Responsible AI</span>
-            </a>
-
-            <a href="certificates/AI_Skills_Hub/Microsoft%20Copilot.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/Microsoft_Copilot.png" />
-                <span>Microsoft Copilot</span>
-            </a>
-
-            <a href="certificates/AI_Skills_Hub/AI%20and%20Accessibility.pdf" target="_blank" class="cert-tile">
-                <img src="Images/AI_Skills_Hub_Images/AI_and_Accessibility.png" />
-                <span>AI and Accessibility</span>
-            </a>
-
         </div>
     }
+    
 </div>
+
+
 
 @code {
     private bool expanded = false;
